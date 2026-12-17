@@ -1,0 +1,23 @@
+{
+  "title": "FORM-20857 (Part 2): Complete Resolution of the 3-Dimensional Case of Question 9 (q:idfree)",
+  "description": "- Source paper: I. Kaygorodov, C. Martín González, A. Viruel, \"Evolution algebras: a survey of results and a list of open problems\", arXiv:2610.22248 (https://doi.org/10.48550/arxiv.2610.22248). - Question 9 (q:idfree): > \"Classify the idempotent-free non-solvable evolution algebras of dimension $3$ and $4$ over $\\mathbb{C}$. In dimension $3$, is $A^{(\\infty)}$ always isomorphic to the algebra $W_0$ of Section 2.1, and do these algebras form a two-parameter family?\"",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:2610.22248",
+      "relation": "references",
+      "scheme": "arxiv"
+    }
+  ]
+}
